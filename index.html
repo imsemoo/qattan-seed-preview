@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>في كل بذرة عالم | مؤسسة عبد المحسن القطان</title>
+  <meta name="description" content="مسرح ومكتبة ومرسم وساحة وكل منها داخل بذرة في نموذج مقترح لموقع مؤسسة عبد المحسن القطان.">
+  <meta name="claude:search" content="Arabic home-page concept for a cultural foundation. Scrolling moves a camera along a table where an almond, a carob pod, a bean pod and a sunflower open onto miniature worlds, followed by a programme, grants, a seed library and visit details. Dark blue, coral and paper. A proposal, not an official site.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#060b26">
+  <link rel="alternate" hreflang="ar" href="index.html">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="icon" href="assets/brand/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/vazirmatn-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css?v=19">
+  <link rel="stylesheet" href="css/site.css?v=19">
+  <script>
+    // The camera journey needs motion and a web server. Everyone else gets the same story as still pictures.
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches && location.protocol !== "file:" && window.WebGL2RenderingContext)
+      document.documentElement.classList.add("live");
+  </script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true">
+    <symbol id="seed" viewBox="0 0 24 24"><path d="M12 4c4 3.6 5.5 6.800 5.500 10A5.500 5.500 0 0 1 6.500 14C6.500 10.800 8 7.600 12 4Z" fill="currentColor"/></symbol>
+    <symbol id="flower" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="12" cy="5.800" rx="2.700" ry="3.800"/><ellipse cx="12" cy="5.800" rx="2.700" ry="3.800" transform="rotate(72 12 12)"/><ellipse cx="12" cy="5.800" rx="2.700" ry="3.800" transform="rotate(144 12 12)"/><ellipse cx="12" cy="5.800" rx="2.700" ry="3.800" transform="rotate(216 12 12)"/><ellipse cx="12" cy="5.800" rx="2.700" ry="3.800" transform="rotate(288 12 12)"/></g></symbol>
+    <symbol id="fruit" viewBox="0 0 24 24"><circle cx="12" cy="14.500" r="6.500" fill="currentColor"/><path d="M12 9c0-3 1.500-5.500 5-6-.200 3-2 5-5 6Z" fill="currentColor"/></symbol>
+  </svg>
+
+  <a class="skip" href="#programme">تجاوزوا إلى المحتوى</a>
+
+  <header class="masthead">
+    <a class="logo" href="#top" aria-label="مؤسسة عبد المحسن القطان بداية الصفحة">
+      <img class="logo-light" src="assets/brand/logo-white.svg" alt="" width="99" height="60">
+      <img class="logo-ink" src="assets/brand/logo-dark.svg" alt="" width="99" height="60">
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-menu">القائمة</button>
+    <nav id="main-menu" class="main-menu" aria-label="القائمة الرئيسية">
+      <a href="#programme">في القطان</a>
+      <a href="#grants">المنح</a>
+      <a href="#library">مكتبة البذور</a>
+      <a href="#visit">زوروا المركز</a>
+    </nav>
+    <a class="language" href="en.html" lang="en" hreflang="en" dir="ltr">English</a>
+  </header>
+
+  <main id="top">
+    <div class="journey">
+      <div class="backdrop" aria-hidden="true"><canvas class="table"></canvas></div>
+
+      <section class="chapter opening" data-chapter="opening">
+        <div class="words">
+          <h1>في كل بذرة عالم</h1>
+          <p>مسرح ومكتبة ومرسم وساحة<br>انزلوا قليلا لتنفتح البذرة</p>
+          <a class="plain-link" href="#programme">أو اذهبوا مباشرة إلى البرنامج</a>
+          <p class="notice">نموذج من تاك تيك وليس الموقع الرسمي</p>
+        </div>
+        <img class="still" src="assets/seeds/almond-closed-small.webp" width="1792" height="1013" alt="لوزة مغلقة في العتمة يتسرب ضوء مرجاني من شق في قشرتها">
+      </section>
+
+      <section class="chapter" id="almond" data-chapter="almond">
+        <div class="words">
+          <h2>الثقافة والفنون</h2>
+          <div class="aside">
+            <p>عروض ومعارض ومنح وإقامات للفنانين<br>الستارة مفتوحة والكراسي تنتظر</p>
+            <a class="plain-link" href="#stage-event">كرسي في الوسط يوم 15 نيسان</a>
+          </div>
+        </div>
+        <img class="still" loading="lazy" src="assets/seeds/almond-open-small.webp" width="1792" height="1013" alt="لوزة مفتوحة في داخلها مسرح خشبي صغير بكراس مرجانية">
+      </section>
+
+      <section class="chapter" id="carob" data-chapter="carob">
+        <div class="words">
+          <h2>التعلم والتفكير النقدي</h2>
+          <div class="aside">
+            <p>رفوف مفتوحة وتمارين جاهزة للصف<br>ومعلمون يتعلم بعضهم من بعض</p>
+            <a class="plain-link" href="#library">خذوا تمرينا من مكتبة البذور</a>
+          </div>
+        </div>
+        <img class="still" loading="lazy" src="assets/seeds/carob-small.webp" width="1792" height="1013" alt="قرن خروب صارت حجرات بذوره رفوف مكتبة وطاولات قراءة">
+      </section>
+
+      <section class="chapter" id="bean" data-chapter="bean">
+        <div class="words">
+          <h2>الأطفال والشباب</h2>
+          <div class="aside">
+            <p>طاولة طويلة وورق كثير<br>يجرب الأطفال أولا ثم يشرحون لنا ما فعلوه</p>
+            <a class="plain-link" href="#studio-event">ورشة الحكاية المصورة للمعلمين يوم 20 آذار</a>
+          </div>
+        </div>
+        <img class="still" loading="lazy" src="assets/seeds/bean-small.webp" width="1792" height="1013" alt="قرن فول أخضر في داخله مرسم أطفال بطاولة طويلة وألوان وطائرات ورقية">
+      </section>
+
+      <section class="chapter" id="sunflower" data-chapter="sunflower">
+        <div class="words">
+          <h2>الفعاليات العامة</h2>
+          <div class="aside">
+            <p>ساحة لمن يمر ولمن يأتي قاصدا<br>لقاءات ونقاشات وعروض تحت السماء</p>
+            <a class="plain-link" href="#visit">خططوا للزيارة</a>
+          </div>
+        </div>
+        <img class="still" loading="lazy" src="assets/seeds/sunflower-small.webp" width="1792" height="1013" alt="زهرة عباد شمس تتحول صفوف بذورها إلى مدرج حول ساحة مضاءة">
+      </section>
+
+      <section class="chapter archive" id="archive" data-chapter="archive">
+        <div class="words">
+          <h2><span class="count">3026</span> خبرا في الأرشيف<br>وكل خبر بذرة</h2>
+          <p>لا ينتهي النشاط حين يغلق الباب<br>صفحته بذرة قبل موعده وزهرة في أيامه<br>وثمرة حين يخرج منه كتاب أو معرض أو تمرين</p>
+        </div>
+      </section>
+
+      <nav class="seed-nav" aria-label="البذور الأربع">
+        <a href="#almond">الفنون</a>
+        <a href="#carob">التعلم</a>
+        <a href="#bean">الأطفال</a>
+        <a href="#sunflower">الساحة</a>
+      </nav>
+    </div>
+
+    <section class="programme" id="programme">
+      <div class="section-head">
+        <h2>ما زرعنا وما أزهر</h2>
+        <div class="stages" role="group" aria-label="تصفية البرنامج">
+          <button type="button" aria-pressed="true" data-stage="all">الكل</button>
+          <button type="button" aria-pressed="false" data-stage="flower"><svg aria-hidden="true"><use href="#flower"/></svg>زهرة الآن</button>
+          <button type="button" aria-pressed="false" data-stage="seed"><svg aria-hidden="true"><use href="#seed"/></svg>بذرة قريبا</button>
+          <button type="button" aria-pressed="false" data-stage="fruit"><svg aria-hidden="true"><use href="#fruit"/></svg>ثمرة اكتملت</button>
+        </div>
+      </div>
+      <p class="visually-hidden" role="status" data-programme-status></p>
+
+      <ol class="events">
+        <li class="event" data-stage="flower">
+          <p class="event-date"><span class="day">الآن</span> حتى 28 شباط 2027</p>
+          <div class="event-body">
+            <h3>قبل الإنبات</h3>
+            <p>معرض جماعي أخذ فيه كل فنان بذرة وعاد بعمل<br>يوميا ما عدا الجمعة</p>
+          </div>
+          <div class="lying lying-sunflower"><img src="assets/cuts/sunflower-1000.webp" srcset="assets/cuts/sunflower-1000.webp 1000w, assets/cuts/sunflower-2000.webp 2000w" sizes="(max-width: 44rem) 110vw, 72vw" alt="" loading="lazy" width="2107" height="899"></div>
+          <p class="event-stage"><svg aria-hidden="true"><use href="#flower"/></svg>زهرة</p>
+        </li>
+        <li class="event" data-stage="seed" id="studio-event">
+          <p class="event-date"><span class="day" aria-hidden="true">20</span>20 آذار 2027</p>
+          <div class="event-body">
+            <h3>الحكاية المصورة</h3>
+            <p>ورشة للمعلمات والمعلمين<br>السبت من 11:00 إلى 13:00</p>
+            <button class="plain-link" type="button" data-start="20270320T110000" data-end="20270320T130000">أضيفوها إلى التقويم<span class="visually-hidden"> الحكاية المصورة</span></button>
+          </div>
+          <div class="lying lying-bean"><img src="assets/cuts/bean-1000.webp" srcset="assets/cuts/bean-1000.webp 1000w, assets/cuts/bean-2300.webp 2300w" sizes="(max-width: 44rem) 110vw, 72vw" alt="" loading="lazy" width="2631" height="572"></div>
+          <p class="event-stage"><svg aria-hidden="true"><use href="#seed"/></svg>بذرة</p>
+        </li>
+        <li class="event" data-stage="seed">
+          <p class="event-date"><span class="day" aria-hidden="true">3</span>3 نيسان 2027</p>
+          <div class="event-body">
+            <h3>ليلة بين الرفوف</h3>
+            <p>قراءة للعائلات في مكتبة ليلى المقدادي القطان<br>السبت من 17:00 إلى 19:00</p>
+            <button class="plain-link" type="button" data-start="20270403T170000" data-end="20270403T190000">أضيفوها إلى التقويم<span class="visually-hidden"> ليلة بين الرفوف</span></button>
+          </div>
+          <div class="lying lying-carob"><img src="assets/cuts/carob-1000.webp" srcset="assets/cuts/carob-1000.webp 1000w, assets/cuts/carob-2300.webp 2300w" sizes="(max-width: 44rem) 110vw, 72vw" alt="" loading="lazy" width="2610" height="505"></div>
+          <p class="event-stage"><svg aria-hidden="true"><use href="#seed"/></svg>بذرة</p>
+        </li>
+        <li class="event" data-stage="seed" id="stage-event">
+          <p class="event-date"><span class="day" aria-hidden="true">15</span>15 نيسان 2027</p>
+          <div class="event-body">
+            <h3>كرسي في الوسط</h3>
+            <p>عرض لممثل واحد<br>الخميس من 19:00 إلى 20:15</p>
+            <button class="plain-link" type="button" data-start="20270415T190000" data-end="20270415T201500">أضيفوها إلى التقويم<span class="visually-hidden"> كرسي في الوسط</span></button>
+          </div>
+          <div class="lying lying-almond-open"><img src="assets/cuts/almond-open-1000.webp" srcset="assets/cuts/almond-open-1000.webp 1000w, assets/cuts/almond-open-2100.webp 2100w" sizes="(max-width: 44rem) 110vw, 72vw" alt="" loading="lazy" width="2182" height="888"></div>
+          <p class="event-stage"><svg aria-hidden="true"><use href="#seed"/></svg>بذرة</p>
+        </li>
+        <li class="event" data-stage="fruit">
+          <p class="event-date"><span class="day">كتاب</span> خرج من ورشة 2025</p>
+          <div class="event-body">
+            <h3>حكايات من الصف</h3>
+            <p>بدأ بتمرين رسم من ثلاثة مشاهد<br>وعاد إلينا من الصفوف كتابا</p>
+            <a class="plain-link" href="#library">التمرين في مكتبة البذور</a>
+          </div>
+          <div class="book" aria-hidden="true"><div class="book-cover"><span>حكايات من الصف</span><img src="assets/cuts/bean-1000.webp" srcset="assets/cuts/bean-1000.webp 1000w, assets/cuts/bean-2300.webp 2300w" sizes="40vw" alt="" loading="lazy" width="2631" height="572"></div></div>
+          <p class="event-stage"><svg aria-hidden="true"><use href="#fruit"/></svg>ثمرة</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="grants" id="grants">
+      <h2>موسم الزرع</h2>
+      <p class="grants-lead">أمثلة توضيحية وليست منحا مفتوحة<br>كل لوزة في الحقل يوم وكل زهرة آخر موعد لمنحة</p>
+      <div class="grant-list">
+        <details class="grant" data-until="2027-04-30">
+          <summary><span class="grant-title">منحة الكتاب الأول</span><span class="grant-left">حتى 30 نيسان 2027</span></summary>
+          <p>لكتابة أول كتاب ونشره<br>للكاتبات والكتاب الذين لم ينشروا كتابا بعد أينما كانوا<br>آخر موعد 30 نيسان 2027</p>
+        </details>
+        <details class="grant" data-until="2027-05-20">
+          <summary><span class="grant-title">إقامة فنية قصيرة</span><span class="grant-left">حتى 20 أيار 2027</span></summary>
+          <p>أربعة أسابيع من العمل في مرسم<br>للفنانات والفنانين في بداية مسارهم أفرادا أو ثنائيات<br>آخر موعد 20 أيار 2027</p>
+        </details>
+        <details class="grant" data-until="2027-06-01">
+          <summary><span class="grant-title">مشروع صغير للصف</span><span class="grant-left">حتى 1 حزيران 2027</span></summary>
+          <p>مواد ومرافقة لفكرة يجربها الصف<br>لمعلمات ومعلمي المرحلة الأساسية بموافقة المدرسة<br>آخر موعد 1 حزيران 2027</p>
+        </details>
+      </div>
+      <div class="field" aria-hidden="true"></div>
+    </section>
+
+    <section class="library" id="library">
+      <div class="library-head">
+        <h2>مكتبة البذور</h2>
+        <p>خذوا تمرينا إلى صفكم وأعيدوا إلينا ما نبت منه<br>افتحوا بذرة لتروا حصيلتها</p>
+      </div>
+      <ul class="strips">
+        <li class="strip strip-coral">
+          <h3><button type="button" aria-expanded="true" aria-controls="result-1">كرسي في الوسط</button></h3>
+          <p class="strip-what">تمرين ارتجال<br>15 دقيقة من عمر 12</p>
+          <div class="strip-seed strip-almond-open"><img class="shut" src="assets/cuts/almond-closed-1400.webp" alt="" loading="lazy" width="1384" height="803"><img src="assets/cuts/almond-open-1000.webp" srcset="assets/cuts/almond-open-1000.webp 1000w, assets/cuts/almond-open-2100.webp 2100w" sizes="(max-width: 44rem) 100vw, 52vw" alt="" loading="lazy" width="2182" height="888"></div>
+          <div class="strip-result" id="result-1"><h4>حصيلتها</h4><p>أربعة مشاهد قصيرة كتبها طلاب<br>وسؤال واحد تكرر فيها كلها<br>من سيجلس هنا</p></div>
+        </li>
+        <li class="strip strip-sand">
+          <h3><button type="button" aria-expanded="false" aria-controls="result-2">اسألوا الكتاب</button></h3>
+          <p class="strip-what">تمرين قراءة<br>حصة واحدة من عمر 9</p>
+          <div class="strip-seed strip-carob"><img src="assets/cuts/carob-1000.webp" srcset="assets/cuts/carob-1000.webp 1000w, assets/cuts/carob-2300.webp 2300w" sizes="(max-width: 44rem) 100vw, 52vw" alt="" loading="lazy" width="2610" height="505"></div>
+          <div class="strip-result" id="result-2"><h4>حصيلتها</h4><p>ستون سؤالا من ثلاثة صفوف<br>جمعتها معلمة في دفتر يستعمله زملاؤها اليوم</p></div>
+        </li>
+        <li class="strip strip-sun">
+          <h3><button type="button" aria-expanded="false" aria-controls="result-3">ثلاثة مشاهد</button></h3>
+          <p class="strip-what">تمرين رسم<br>حصتان من عمر 6</p>
+          <div class="strip-seed strip-bean"><img src="assets/cuts/bean-1000.webp" srcset="assets/cuts/bean-1000.webp 1000w, assets/cuts/bean-2300.webp 2300w" sizes="(max-width: 44rem) 100vw, 52vw" alt="" loading="lazy" width="2631" height="572"></div>
+          <div class="strip-result" id="result-3"><h4>حصيلتها</h4><p>رسوم الطريق إلى المدرسة<br>ثم كتاب حكايات من الصف</p></div>
+        </li>
+        <li class="strip strip-night">
+          <h3><button type="button" aria-expanded="false" aria-controls="result-4">خريطة الحي</button></h3>
+          <p class="strip-what">تمرين مشي وملاحظة<br>ساعة للجميع</p>
+          <div class="strip-seed strip-sunflower"><img src="assets/cuts/sunflower-1000.webp" srcset="assets/cuts/sunflower-1000.webp 1000w, assets/cuts/sunflower-2000.webp 2000w" sizes="(max-width: 44rem) 100vw, 52vw" alt="" loading="lazy" width="2107" height="899"></div>
+          <div class="strip-result" id="result-4"><h4>حصيلتها</h4><p>خريطة كبيرة رسمها الجيران<br>علقت في الساحة أسبوعا كاملا</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="visit" id="visit">
+      <img class="visit-seed" src="assets/seeds/almond-closed-small.webp" alt="" loading="lazy" width="1792" height="1013">
+      <canvas class="visit-seed visit-film" width="1600" height="905" aria-hidden="true"></canvas>
+      <div class="visit-words">
+        <h2>تعالوا وافتحوا واحدة</h2>
+        <address>27 شارع جمعية النهضة النسائية<br>الطيرة رام الله</address>
+        <p>الساعة الآن في رام الله <time data-clock>--:--</time></p>
+        <p>اتصلوا قبل المجيء للتأكد من ساعات العمل<br>أو للسؤال عن تسهيلات الوصول</p>
+        <p class="contact"><a href="tel:+97022960544"><bdi dir="ltr">00970 2 296 0544</bdi></a><a href="mailto:info@qattanfoundation.org"><bdi dir="ltr">info@qattanfoundation.org</bdi></a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>مؤسسة خيرية مستقلة تأسست عام 1993 وتعمل في الثقافة والتربية في فلسطين والعالم العربي<br>مسجلة في المملكة المتحدة برقم 1029450</p>
+    <p>نموذج مقترح من تاك تيك<br>الفعاليات والمنح والتمارين ونتائجها والكتاب المذكور للتوضيح فقط<br>صور البذور وحركتها مولدة بالذكاء الاصطناعي</p>
+    <a class="plain-link" href="#top">إلى الأعلى</a>
+  </footer>
+
+  <script type="module" src="js/journey.js?v=19" onerror="document.documentElement.classList.remove('live')"></script>
+  <script type="module" src="js/site.js?v=19"></script>
+  <script type="module" src="js/open-by-hand.js?v=19"></script>
+</body>
+</html>
